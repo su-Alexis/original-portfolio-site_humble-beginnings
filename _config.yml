@@ -3,5 +3,5 @@ description: Cybersecurity Portfolio | Projects, Technical Writeups, and Hands-O
 theme: jekyll-theme-midnight
 show_downloads: false
 url: "https://su-alexis.github.io"
-baseurl: ""
+baseurl: "/original-portfolio-site_humble-beginnings"
 lang: en-US
